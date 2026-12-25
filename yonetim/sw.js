@@ -1,4 +1,4 @@
-var ON = "dcy-", C = ON + "202612251115";
+var ON = "dcy-", C = ON + "202612251748";
 var DOSYA = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(C).then(function (c) { return c.addAll(DOSYA); }).then(function () { return self.skipWaiting(); }));
